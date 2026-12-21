@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>PS MODELS // Dalek Prop Archive &amp; Convention Displays</title>
 <style>
   :root {
@@ -72,6 +72,7 @@
     border-bottom: 2px solid var(--tw-border);
     padding: 10px 0;
     margin-bottom: 14px;
+    gap: 12px;
   }
 
   .brand-left {
@@ -83,6 +84,7 @@
   .tw-hex-logo {
     width: 44px;
     height: 44px;
+    flex-shrink: 0;
     filter: drop-shadow(0 0 8px var(--tw-cyan-bright));
   }
 
@@ -102,6 +104,12 @@
     text-transform: uppercase;
   }
 
+  .banner-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
   .status-ticker {
     font-family: monospace;
     font-size: 0.78rem;
@@ -112,6 +120,7 @@
     border-radius: 4px;
     letter-spacing: 1px;
     text-transform: uppercase;
+    white-space: nowrap;
   }
 
   .audio-toggle-btn {
@@ -125,7 +134,7 @@
     cursor: pointer;
     text-transform: uppercase;
     letter-spacing: 1px;
-    margin-left: 10px;
+    white-space: nowrap;
   }
 
   /* Main Terminal Frame */
@@ -159,13 +168,14 @@
     color: var(--tw-muted);
   }
 
-  /* Widescreen Layout Frame */
+  /* Desktop Frame Layout */
   .tw-frame-layout {
     display: flex;
     height: 80vh;
     min-height: 680px;
   }
 
+  /* Desktop Left Scrollbar Rail */
   .tw-scrollbar-rail {
     width: 28px;
     background: #060c14;
@@ -212,14 +222,14 @@
   .dossier-title-row {
     display: flex;
     justify-content: space-between;
-    align-items: flex-start; /* Lines up title with top of the photo */
+    align-items: flex-start;
     gap: 32px;
     margin-bottom: 26px;
   }
 
   .dossier-title-text {
     flex: 1;
-    padding-top: 4px; /* Optical adjustment to line up with photo border */
+    padding-top: 4px;
   }
 
   h2.dossier-header {
@@ -243,10 +253,10 @@
     text-transform: uppercase;
   }
 
-  /* Top Right Featured Photo Frame (Enlarged) */
+  /* Top Right Featured Photo Frame */
   .header-photo-frame {
     position: relative;
-    height: 255px; /* Substantially larger presentation */
+    height: 255px;
     border: 1px solid var(--tw-border-bright);
     border-radius: 6px;
     overflow: hidden;
@@ -336,7 +346,7 @@
   /* Project Showcase Cards */
   .project-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
     gap: 24px;
     margin: 24px 0 36px 0;
   }
@@ -362,7 +372,7 @@
   }
 
   .card-top {
-    padding: 20px 24px;
+    padding: 18px 22px;
     border-bottom: 1px solid var(--tw-border);
     background: #060e18;
     display: flex;
@@ -389,12 +399,12 @@
   }
 
   .card-body {
-    padding: 24px;
+    padding: 22px;
     flex: 1;
   }
 
   .project-title {
-    font-size: 1.25rem;
+    font-size: 1.22rem;
     color: #fff;
     margin: 0 0 8px 0;
     text-transform: uppercase;
@@ -429,7 +439,7 @@
   }
 
   .card-footer {
-    padding: 16px 24px;
+    padding: 16px 22px;
     background: #050b12;
     border-top: 1px solid #14283d;
     display: flex;
@@ -481,13 +491,138 @@
     font-size: 0.84rem;
   }
 
-  @media (max-width: 900px) {
-    .dossier-title-row { flex-direction: column; align-items: flex-start; }
-    .header-photo-frame { height: 240px; width: 100%; max-width: 320px; }
-    .header-photo { width: 100%; height: 100%; object-fit: cover; }
-    .hero-grid { grid-template-columns: 1fr; }
-    .project-grid { grid-template-columns: 1fr; }
-    .inner-pane { padding: 20px 18px 100px 18px; }
+  /* =======================================================================
+     MOBILE RESPONSIVE ADAPTATIONS (< 820px)
+     Transforms the desktop fixed-frame HUD into a native touch mobile page
+     ======================================================================= */
+  @media (max-width: 820px) {
+    .content-layer {
+      width: 100vw;
+      max-width: 100%;
+      padding: 10px 10px 60px 10px;
+    }
+
+    /* Wrap banner header */
+    .brand-banner {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 12px;
+    }
+
+    .brand-left {
+      gap: 12px;
+    }
+
+    .brand-title {
+      font-size: 1.1rem;
+      letter-spacing: 2px;
+    }
+
+    .banner-actions {
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+    }
+
+    .status-ticker {
+      font-size: 0.72rem;
+      padding: 6px 8px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .address-bar {
+      display: none; /* Hide simulated path bar on phones to save space */
+    }
+
+    /* Un-constrain desktop window frame for native mobile touch scrolling */
+    .tw-frame-layout {
+      display: block;
+      height: auto;
+      min-height: unset;
+    }
+
+    /* Hide desktop scrollbar rail on touch screens */
+    .tw-scrollbar-rail {
+      display: none;
+    }
+
+    .inner-pane {
+      padding: 20px 14px 60px 14px;
+      overflow-y: visible;
+      height: auto;
+    }
+
+    /* Stack header row and center photo on phones */
+    .dossier-title-row {
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+      text-align: center;
+    }
+
+    .dossier-title-text {
+      padding-top: 0;
+      width: 100%;
+    }
+
+    h2.dossier-header {
+      font-size: 1.35rem;
+      border-left: none;
+      padding-left: 0;
+      text-align: center;
+    }
+
+    .dossier-sub {
+      text-align: center;
+      font-size: 0.78rem;
+    }
+
+    /* Make photo frame fluid and touch-friendly */
+    .header-photo-frame {
+      height: 280px;
+      width: 100%;
+      max-width: 320px;
+    }
+
+    .header-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Stack Hero info & stats vertically */
+    .hero-grid {
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .hero-box {
+      padding: 18px 16px;
+    }
+
+    /* Single column project cards */
+    .project-grid {
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .project-card {
+      min-height: auto;
+    }
+
+    .card-top, .card-body, .card-footer {
+      padding-left: 16px;
+      padding-right: 16px;
+    }
+
+    .con-box {
+      padding: 18px 16px;
+    }
+
+    .fan-disclaimer {
+      padding: 16px;
+    }
   }
 </style>
 </head>
@@ -506,7 +641,7 @@
         <div class="brand-sub">Prop Builds • Scaled &amp; Full-Size Daleks • Convention Displays</div>
       </div>
     </div>
-    <div style="display: flex; align-items: center;">
+    <div class="banner-actions">
       <div id="statusTicker" class="status-ticker">STATUS: Live / UK Convention Displays Active</div>
       <button id="soundToggle" class="audio-toggle-btn">AUDIO: ON</button>
     </div>
@@ -521,7 +656,7 @@
 
     <!-- FRAME: SCROLLBAR + INNER PANE -->
     <div class="tw-frame-layout">
-      <!-- Left Scrollbar Rail -->
+      <!-- Left Scrollbar Rail (Desktop Only) -->
       <div class="tw-scrollbar-rail">
         <button id="scrollUpBtn" class="rail-btn">▲</button>
         <div id="scrollThumb" class="scroll-thumb"></div>
@@ -531,7 +666,7 @@
       <!-- Scrollable Inner Content -->
       <div id="innerPane" class="inner-pane">
 
-        <!-- TITLE ROW: LEFT-JUSTIFIED TITLE ALIGNED WITH TOP OF THE PHOTO -->
+        <!-- TITLE ROW: TITLE + PHOTO -->
         <div class="dossier-title-row">
           <div class="dossier-title-text">
             <h2 class="dossier-header">Workshop Build Archive</h2>
@@ -623,7 +758,7 @@
               </div>
               <div class="card-body">
                 <h4 class="project-title">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/></svg>
                   Casmod Voice Modulator &amp; Controls
                 </h4>
                 <div class="project-desc">
@@ -672,15 +807,18 @@
 <script>
 (function() {
   /* =======================================================================
-     1. ANIMATED SWIRLING ENERGY RIBBONS
+     1. ANIMATED SWIRLING ENERGY RIBBONS (Adaptive Resolution for Mobile)
      ======================================================================= */
   const canvas = document.getElementById("hubBgCanvas");
   const ctx = canvas.getContext("2d");
   let w = 0, h = 0, t = 0;
 
   function resize() {
-    w = canvas.width = Math.max(320, Math.floor(window.innerWidth * 0.75));
-    h = canvas.height = Math.max(320, Math.floor(window.innerHeight * 0.75));
+    // Optimised render size for high performance on phone GPUs
+    const isMobile = window.innerWidth <= 820;
+    const scale = isMobile ? 0.5 : 0.75;
+    w = canvas.width = Math.max(320, Math.floor(window.innerWidth * scale));
+    h = canvas.height = Math.max(320, Math.floor(window.innerHeight * scale));
   }
   window.addEventListener("resize", resize, false);
   resize();
@@ -770,7 +908,7 @@
   buildHexEmblem(document.getElementById("topLogo"), "rgba(56, 189, 248, 0.2)", "#38bdf8");
 
   /* =======================================================================
-     3. WEB AUDIO INTERFACE BLEEPS
+     3. WEB AUDIO INTERFACE BLEEPS (Mobile Touch Supported)
      ======================================================================= */
   let audioEnabled = true;
   let audioCtx = null;
@@ -804,13 +942,14 @@
   });
 
   /* =======================================================================
-     4. INNER SCROLLBAR SYNCHRONISATION
+     4. DESKTOP SCROLLBAR SYNCHRONISATION (Disabled cleanly on mobile)
      ======================================================================= */
   const innerPane = document.getElementById("innerPane");
   const scrollThumb = document.getElementById("scrollThumb");
   const rail = document.querySelector(".tw-scrollbar-rail");
 
   function syncScroll() {
+    if (window.innerWidth <= 820) return; // Native scrolling on mobile
     const pad = 24;
     const trackH = rail.clientHeight - pad * 2;
     if (trackH <= 20) return;
