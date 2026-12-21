@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PS MODELS // Dalek Prop Engineering &amp; Exhibition Hub</title>
+<title>PS MODELS // Dalek Prop Archive &amp; Convention Displays</title>
 <style>
   :root {
     --tw-bg: #05090f;
@@ -34,7 +34,7 @@
     overflow-x: hidden;
   }
 
-  /* Animated Canvas Background (Torchwood Cardiff Hub Energy Ribbons) */
+  /* Animated Canvas Background (Energy Ribbons) */
   #hubBgCanvas {
     position: fixed;
     top: 0;
@@ -128,7 +128,7 @@
     margin-left: 10px;
   }
 
-  /* Main Torchwood Terminal Frame */
+  /* Main Terminal Frame */
   .tw-terminal-window {
     background: rgba(10, 19, 30, 0.94);
     border: 1px solid var(--tw-border);
@@ -210,7 +210,7 @@
 
   /* Technical Typography */
   h2.dossier-header {
-    font-size: 1.6rem;
+    font-size: 1.5rem;
     color: #fff;
     text-transform: uppercase;
     letter-spacing: 2px;
@@ -299,7 +299,6 @@
     transition: all 0.25s ease;
     text-decoration: none;
     color: inherit;
-    position: relative;
   }
 
   .project-card:hover {
@@ -341,7 +340,7 @@
   }
 
   .project-title {
-    font-size: 1.3rem;
+    font-size: 1.25rem;
     color: #fff;
     margin: 0 0 8px 0;
     text-transform: uppercase;
@@ -397,13 +396,35 @@
     color: #fff;
   }
 
-  /* Convention Troopings & Appearances Box */
+  /* Convention Appearances Box */
   .con-box {
     background: rgba(10, 19, 30, 0.6);
     border: 1px dashed var(--tw-border-bright);
     border-radius: 6px;
     padding: 24px;
-    margin-top: 24px;
+    margin-top: 16px;
+    margin-bottom: 32px;
+  }
+
+  /* Legal / Fan Disclaimer */
+  .fan-disclaimer {
+    background: rgba(15, 23, 42, 0.85);
+    border: 1px solid #1e293b;
+    border-left: 4px solid var(--tw-muted);
+    border-radius: 4px;
+    padding: 18px 22px;
+    margin-top: 36px;
+    font-size: 0.82rem;
+    line-height: 1.6;
+    color: #94a3b8;
+  }
+  .fan-disclaimer strong {
+    color: #cbd5e1;
+    display: block;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.84rem;
   }
 
   @media (max-width: 900px) {
@@ -424,12 +445,12 @@
     <div class="brand-left">
       <svg id="topLogo" class="tw-hex-logo" viewBox="-24 -8 48 48"></svg>
       <div>
-        <div class="brand-title">PS MODELS // TORCHWOOD ARCHIVE</div>
-        <div class="brand-sub">Prop Engineering • Screen-Accurate Daleks • Convention Exhibitions</div>
+        <div class="brand-title">PS MODELS // WORKSHOP REPOSITORY</div>
+        <div class="brand-sub">Prop Builds • Scaled &amp; Full-Size Daleks • Convention Displays</div>
       </div>
     </div>
     <div style="display: flex; align-items: center;">
-      <div id="statusTicker" class="status-ticker">STATUS: Live / UK Convention Operations Active</div>
+      <div id="statusTicker" class="status-ticker">STATUS: Live / UK Convention Displays Active</div>
       <button id="soundToggle" class="audio-toggle-btn">AUDIO: ON</button>
     </div>
   </div>
@@ -437,8 +458,8 @@
   <!-- MAIN TERMINAL WINDOW -->
   <div class="tw-terminal-window">
     <div class="terminal-topbar">
-      <span class="window-tab">PORTAL // PSMODELS.CO.UK</span>
-      <span class="address-bar">/TORCHWOOD HUB/EXTERNAL_ARCHIVES/INDEX</span>
+      <span class="window-tab">ARCHIVE // PSMODELS.CO.UK</span>
+      <span class="address-bar">/WORKSHOP_REPOSITORY/PUBLIC_ARCHIVE/INDEX</span>
     </div>
 
     <!-- FRAME: SCROLLBAR + INNER PANE -->
@@ -453,28 +474,32 @@
       <!-- Scrollable Inner Content -->
       <div id="innerPane" class="inner-pane">
 
-        <h2 class="dossier-header">Workshop Engineering &amp; Prop Archive</h2>
-        <div class="dossier-sub">Designation: Paul Shep Models (PS Models) • UK Dalek Builder &amp; Exhibition Specialist</div>
+        <h2 class="dossier-header">Workshop Build Archive</h2>
+        <div class="dossier-sub">Designation: Paul Shep Models (PS Models) • UK Dalek Builder</div>
 
         <!-- HERO INTRO -->
         <div class="hero-box">
           <div class="hero-grid">
             <div>
               <p style="margin-top: 0;">
-                Welcome to <strong>PS Models</strong>. I am a UK-based prop builder and model maker dedicated to creating full-size, screen-accurate <strong>Daleks</strong> and custom sci-fi props for UK conventions, charity troopings, fan exhibitions, and community events.
+                Welcome to <strong>PS Models</strong>. I build Daleks across various scales to take to sci-fi conventions, comic-cons, charity fundraisers, and fan events across the UK.
               </p>
               <p style="margin-bottom: 0;">
-                Every build combines traditional fiberglass, timber, and aluminum engineering with cutting-edge electronics—featuring custom real-time digital voice modulators, voice-synchronized dome lighting, and wireless animatronics designed to bring television-accurate Daleks to life on the convention floor.
+                My most prominent builds to date are my custom <strong>60% scale Schmaltzberg Daleks</strong>, and I have recently begun work on my very first full-size build. These projects combine woodwork, 3D printing, and custom electronics—including home-built real-time voice modulators and speech-synchronised dome lights—built for the fun of displaying them, entertaining crowds, and sharing build ideas with fellow enthusiasts.
               </p>
             </div>
             <div class="hero-stats">
               <div class="stat-row">
-                <span class="stat-label">OPERATIONS:</span>
-                <span class="stat-val">UK Nationwide</span>
+                <span class="stat-label">LOCATION:</span>
+                <span class="stat-val">United Kingdom</span>
               </div>
               <div class="stat-row">
-                <span class="stat-label">PRIMARY FOCUS:</span>
-                <span class="stat-val">1:1 Full-Size Daleks</span>
+                <span class="stat-label">CURRENT BUILDS:</span>
+                <span class="stat-val">60% Scale &amp; Full-Size</span>
+              </div>
+              <div class="stat-row">
+                <span class="stat-label">CONSTRUCTION:</span>
+                <span class="stat-val">Timber, 3D Print &amp; Electronics</span>
               </div>
               <div class="stat-row">
                 <span class="stat-label">EXHIBITIONS:</span>
@@ -482,18 +507,14 @@
               </div>
               <div class="stat-row">
                 <span class="stat-label">AUDIO ENGINE:</span>
-                <span class="stat-val">Casmod 44.1kHz Pi Zero 2</span>
-              </div>
-              <div class="stat-row">
-                <span class="stat-label">STATUS:</span>
-                <span class="stat-val" style="color:var(--tw-green);">MISSION READY</span>
+                <span class="stat-val">Casmod Pi Zero 2 W</span>
               </div>
             </div>
           </div>
         </div>
 
-        <h3 class="section-header">Classified Project Dossiers</h3>
-        <p>Explore the full interactive build archives, wiring schematics, and open-source electronics guides below:</p>
+        <h3 class="section-header">Project Archives &amp; Build Documentation</h3>
+        <p>Explore the build logs, variant photo galleries, and open-source electronics guides below:</p>
 
         <!-- PROJECT GRID -->
         <div class="project-grid">
@@ -502,7 +523,7 @@
           <a href="/schmaltzberg-archive/" class="project-card" onclick="playLaunchSound()">
             <div>
               <div class="card-top">
-                <span class="project-tag">ARCHIVE // TW-XENO/DSK-60</span>
+                <span class="project-tag">BUILD ARCHIVE // DSK-60</span>
                 <span class="project-status">● VERIFIED RECORD</span>
               </div>
               <div class="card-body">
@@ -511,18 +532,18 @@
                   The Schmaltzberg Daleks Archive
                 </h4>
                 <div class="project-desc">
-                  The definitive technical dossier detailing the Schmaltzberg Dalek division. Features complete visual build galleries, prop proportions, livery documentation, historical era variants, and design archives from the workshop floor.
+                  A comprehensive dossier detailing the 60% scale Schmaltzberg Dalek division. Features visual build galleries, component details, livery specifications, historical era variant references, and records from the workshop.
                 </div>
                 <div class="tech-pills">
                   <span class="tech-pill">Prop Design</span>
-                  <span class="tech-pill">Full-Size 1:1</span>
-                  <span class="tech-pill">Livery Specs</span>
-                  <span class="tech-pill">Torchwood Cardiff Hub</span>
+                  <span class="tech-pill">60% Scale</span>
+                  <span class="tech-pill">Build Gallery</span>
+                  <span class="tech-pill">Livery Details</span>
                 </div>
               </div>
             </div>
             <div class="card-footer">
-              <span>ACCESS SCHMALTZBERG ARCHIVE</span>
+              <span>VIEW SCHMALTZBERG ARCHIVE</span>
               <span class="arrow">&rarr;</span>
             </div>
           </a>
@@ -531,8 +552,8 @@
           <a href="/Casmod/" class="project-card" onclick="playLaunchSound()">
             <div>
               <div class="card-top">
-                <span class="project-tag">ELECTRONICS // TW-TECH/CASMOD-01</span>
-                <span class="project-status">● OPEN SOURCE ENGINE</span>
+                <span class="project-tag">ELECTRONICS // CASMOD-01</span>
+                <span class="project-status">● OPEN SOURCE GUIDE</span>
               </div>
               <div class="card-body">
                 <h4 class="project-title">
@@ -540,18 +561,18 @@
                   Casmod Voice Modulator &amp; Controls
                 </h4>
                 <div class="project-desc">
-                  A budget, low-cost method of building a powerful Dalek voice modulator and lighting controller on a Raspberry Pi Zero 2 W. Complete with single-line DietPi turnkey installer, 12V MOSFET dome lamp wiring, physical switchboard, and wireless ESP-NOW NeoPixel support.
+                  A budget, low-cost method of building a powerful Dalek voice modulator and lighting controller on a Raspberry Pi Zero 2 W. Complete with a single-line DietPi turnkey installer, 12V MOSFET dome light wiring, physical switchboard, and wireless ESP-NOW NeoPixel support.
                 </div>
                 <div class="tech-pills">
                   <span class="tech-pill">Raspberry Pi Zero 2 W</span>
                   <span class="tech-pill">Real-Time Ring Mod</span>
-                  <span class="tech-pill">12V MOSFET PWM</span>
+                  <span class="tech-pill">12V MOSFET Lights</span>
                   <span class="tech-pill">ESP-NOW Wireless</span>
                 </div>
               </div>
             </div>
             <div class="card-footer">
-              <span>LAUNCH CASMOD TECHNICAL GUIDE</span>
+              <span>VIEW CASMOD BUILD GUIDE</span>
               <span class="arrow">&rarr;</span>
             </div>
           </a>
@@ -559,14 +580,22 @@
         </div>
 
         <!-- CONVENTION / EXHIBITIONS SECTION -->
-        <h3 class="section-header">Convention Appearances &amp; Community Troopings</h3>
+        <h3 class="section-header">Convention Displays &amp; Events</h3>
         <div class="con-box">
           <p style="margin-top: 0;">
-            Our Daleks are built to be experienced up close! We attend sci-fi conventions, comic cons, charity fundraisers, and community festivals across the United Kingdom.
+            I bring my Daleks along to comic-cons, sci-fi events, and charity fundraisers across the United Kingdom for fans to see up close, take photographs with, and enjoy.
           </p>
           <p style="margin-bottom: 0;">
-            Whether entertaining young fans, supporting worthy causes, or showing prospective builders how modern electronics can be integrated into classic Doctor Who prop designs, our builds are designed for full crowd interaction and public engagement.
+            Meeting other enthusiasts, discussing build techniques, and watching people interact with the Daleks is the main motivation behind taking these projects on the road.
           </p>
+        </div>
+
+        <!-- NON-COMMERCIAL / FAN DISCLAIMER -->
+        <div class="fan-disclaimer">
+          <strong>Non-Commercial Fan Project &amp; Copyright Notice</strong>
+          This website, its build logs, and all related documentation are unofficial, non-profit fan tributes created strictly for personal enjoyment, exhibition at events, and sharing construction tips within the builder community. 
+          Daleks, Doctor Who, and related characters, titles, and trademarks are the intellectual property of the British Broadcasting Corporation (BBC) and the Estate of Terry Nation. 
+          This project is completely unofficial, has no commercial intent, and is not authorised, sponsored, affiliated with, or endorsed by the BBC or the Terry Nation Estate. No infringement of copyright or trademark is intended.
         </div>
 
       </div>
@@ -577,7 +606,7 @@
 <script>
 (function() {
   /* =======================================================================
-     1. ANIMATED TORCHWOOD HUB SWIRLING ENERGY RIBBONS
+     1. ANIMATED SWIRLING ENERGY RIBBONS
      ======================================================================= */
   const canvas = document.getElementById("hubBgCanvas");
   const ctx = canvas.getContext("2d");
@@ -647,9 +676,9 @@
   draw();
 
   /* =======================================================================
-     2. TORCHWOOD HEXAGONAL 'T' LOGO BUILDER
+     2. HEXAGONAL EMBLEM GENERATOR
      ======================================================================= */
-  function buildTorchwoodHex(svgEl, fill, stroke) {
+  function buildHexEmblem(svgEl, fill, stroke) {
     const R = 6.8;
     const dx = 1.5 * R;
     const dy = Math.sqrt(3) * R;
@@ -672,7 +701,7 @@
     }
     svgEl.innerHTML = html;
   }
-  buildTorchwoodHex(document.getElementById("topLogo"), "rgba(56, 189, 248, 0.2)", "#38bdf8");
+  buildHexEmblem(document.getElementById("topLogo"), "rgba(56, 189, 248, 0.2)", "#38bdf8");
 
   /* =======================================================================
      3. WEB AUDIO INTERFACE BLEEPS
@@ -750,10 +779,10 @@
      ======================================================================= */
   const ticker = document.getElementById("statusTicker");
   const lines = [
-    "STATUS: Live / UK Convention Operations Active...",
-    "STATUS: Live / 1:1 Screen-Accurate Dalek Deployed...",
+    "STATUS: Live / UK Convention Displays Active...",
+    "STATUS: Live / 60% & Full-Size Build Logs Online...",
     "STATUS: Live / Casmod Voice Engine Online...",
-    "STATUS: Live / Workshop Exeter Operations Nominal..."
+    "STATUS: Live / Workshop Archive Synchronised..."
   ];
   let lIdx = 0;
   setInterval(() => {
