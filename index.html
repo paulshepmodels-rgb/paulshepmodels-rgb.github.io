@@ -208,28 +208,30 @@
   .inner-pane::-webkit-scrollbar { width: 8px; }
   .inner-pane::-webkit-scrollbar-thumb { background: var(--tw-border); border-radius: 4px; }
 
-  /* Title Row with Photo on Top-Right */
+  /* Title Row: Aligned to the top with photo on the right */
   .dossier-title-row {
     display: flex;
     justify-content: space-between;
-    align-items: flex-end;
-    gap: 24px;
-    margin-bottom: 24px;
+    align-items: flex-start; /* Lines up title with top of the photo */
+    gap: 32px;
+    margin-bottom: 26px;
   }
 
   .dossier-title-text {
     flex: 1;
+    padding-top: 4px; /* Optical adjustment to line up with photo border */
   }
 
   h2.dossier-header {
-    font-size: 1.55rem;
+    font-size: 1.65rem;
+    line-height: 1.2;
     color: #fff;
     text-transform: uppercase;
     letter-spacing: 2px;
     border-left: 4px solid var(--tw-cyan-bright);
     padding-left: 14px;
     margin-top: 0;
-    margin-bottom: 6px;
+    margin-bottom: 8px;
   }
 
   .dossier-sub {
@@ -241,14 +243,14 @@
     text-transform: uppercase;
   }
 
-  /* Top Right Featured Photo Frame */
+  /* Top Right Featured Photo Frame (Enlarged) */
   .header-photo-frame {
     position: relative;
-    height: 165px;
+    height: 255px; /* Substantially larger presentation */
     border: 1px solid var(--tw-border-bright);
     border-radius: 6px;
     overflow: hidden;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.7), 0 0 15px var(--tw-cyan-glow);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.75), 0 0 18px var(--tw-cyan-glow);
     background: #04080e;
     flex-shrink: 0;
   }
@@ -275,7 +277,7 @@
     font-family: monospace;
     font-size: 0.65rem;
     color: var(--tw-cyan-bright);
-    padding: 3px 8px;
+    padding: 4px 8px;
     text-align: center;
     letter-spacing: 1px;
     border-top: 1px solid var(--tw-border);
@@ -481,7 +483,7 @@
 
   @media (max-width: 900px) {
     .dossier-title-row { flex-direction: column; align-items: flex-start; }
-    .header-photo-frame { height: 200px; width: 100%; }
+    .header-photo-frame { height: 240px; width: 100%; max-width: 320px; }
     .header-photo { width: 100%; height: 100%; object-fit: cover; }
     .hero-grid { grid-template-columns: 1fr; }
     .project-grid { grid-template-columns: 1fr; }
@@ -529,7 +531,7 @@
       <!-- Scrollable Inner Content -->
       <div id="innerPane" class="inner-pane">
 
-        <!-- TITLE ROW WITH FEATURED PHOTO ON TOP-RIGHT -->
+        <!-- TITLE ROW: LEFT-JUSTIFIED TITLE ALIGNED WITH TOP OF THE PHOTO -->
         <div class="dossier-title-row">
           <div class="dossier-title-text">
             <h2 class="dossier-header">Workshop Build Archive</h2>
