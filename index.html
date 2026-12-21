@@ -208,9 +208,21 @@
   .inner-pane::-webkit-scrollbar { width: 8px; }
   .inner-pane::-webkit-scrollbar-thumb { background: var(--tw-border); border-radius: 4px; }
 
-  /* Technical Typography */
+  /* Title Row with Photo on Top-Right */
+  .dossier-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+
+  .dossier-title-text {
+    flex: 1;
+  }
+
   h2.dossier-header {
-    font-size: 1.5rem;
+    font-size: 1.55rem;
     color: #fff;
     text-transform: uppercase;
     letter-spacing: 2px;
@@ -225,8 +237,48 @@
     font-size: 0.85rem;
     color: var(--tw-cyan);
     letter-spacing: 1px;
-    margin-bottom: 24px;
+    margin-bottom: 0;
     text-transform: uppercase;
+  }
+
+  /* Top Right Featured Photo Frame */
+  .header-photo-frame {
+    position: relative;
+    height: 165px;
+    border: 1px solid var(--tw-border-bright);
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.7), 0 0 15px var(--tw-cyan-glow);
+    background: #04080e;
+    flex-shrink: 0;
+  }
+
+  .header-photo {
+    height: 100%;
+    width: auto;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+  }
+
+  .header-photo-frame:hover .header-photo {
+    transform: scale(1.05);
+  }
+
+  .photo-tech-tag {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(8, 16, 26, 0.85);
+    backdrop-filter: blur(4px);
+    font-family: monospace;
+    font-size: 0.65rem;
+    color: var(--tw-cyan-bright);
+    padding: 3px 8px;
+    text-align: center;
+    letter-spacing: 1px;
+    border-top: 1px solid var(--tw-border);
   }
 
   h3.section-header {
@@ -428,6 +480,9 @@
   }
 
   @media (max-width: 900px) {
+    .dossier-title-row { flex-direction: column; align-items: flex-start; }
+    .header-photo-frame { height: 200px; width: 100%; }
+    .header-photo { width: 100%; height: 100%; object-fit: cover; }
     .hero-grid { grid-template-columns: 1fr; }
     .project-grid { grid-template-columns: 1fr; }
     .inner-pane { padding: 20px 18px 100px 18px; }
@@ -474,8 +529,17 @@
       <!-- Scrollable Inner Content -->
       <div id="innerPane" class="inner-pane">
 
-        <h2 class="dossier-header">Workshop Build Archive</h2>
-        <div class="dossier-sub">Designation: Paul Shep Models (PS Models) • UK Dalek Builder</div>
+        <!-- TITLE ROW WITH FEATURED PHOTO ON TOP-RIGHT -->
+        <div class="dossier-title-row">
+          <div class="dossier-title-text">
+            <h2 class="dossier-header">Workshop Build Archive</h2>
+            <div class="dossier-sub">Designation: Paul Shep Models (PS Models) • UK Dalek Builder</div>
+          </div>
+          <div class="header-photo-frame">
+            <img src="havoc.jpeg" alt="Schmaltzberg Daleks on Patrol" class="header-photo">
+            <div class="photo-tech-tag">ARCHIVE RECORD // REF-HAVOC</div>
+          </div>
+        </div>
 
         <!-- HERO INTRO -->
         <div class="hero-box">
